@@ -15,8 +15,9 @@ class ProductsController < ApplicationController
     @product = Product.new(product_params)
 
     if @product.save
-      redirect_to @product
+      redirect_to @product, notice: "Product created successfully."
     else
+      flash.now[:alert] = @product.errors.full_messages.to_sentence
       render :new, status: :unprocessable_entity
     end
   end

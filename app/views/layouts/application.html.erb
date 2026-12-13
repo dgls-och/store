@@ -24,6 +24,20 @@
   </head>
 
   <body>
-    <%= yield %>
+    <div class="container">
+      <% flash.each do |type, message| %>
+        <div role="<%= type == "alert" ? "alert" : "status" %>" 
+          <% if type != "alert" %>
+            data-controller="flash"
+          <% end %>
+        >
+          <%= message %>
+        </div>
+      <% end %>
+
+      <main>
+        <%= yield %>
+      </main>
+    </div>
   </body>
 </html>
