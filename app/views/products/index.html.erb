@@ -1,4 +1,5 @@
 <%= tag.div id: "products" do %>
+  <%= link_to "Add product", new_product_path %>
   <%= tag.h1 "Products" %>
 
   <% @products.each do |product| %>
