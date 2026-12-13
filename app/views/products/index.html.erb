@@ -2,10 +2,8 @@
   <%= tag.h1 "Products" %>
 
   <% @products.each do |product| %>
-    <%= tag.div id: dom_id(product) do %>
-      <%= link_to product do %>
-        <%= tag.p product.name %>
-      <% end %>
-    <% end %>
+    <p id="<%= dom_id(product) %>" >
+      <%= link_to product.name, product %>
+    </p>
   <% end %>
 <% end %>
