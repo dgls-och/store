@@ -80,4 +80,30 @@ div[role="status"] {
 main > a {
   color: #002;
   font-size: 1.5rem;
+  margin-inline-end: 1rem;
+}
+
+p {
+  font-size: 1.5rem;
+}
+
+p:last-of-type {
+  width: fit-content;
+  margin-block-end: 2rem;
+  padding-block-end: 0.5rem;
+  border-bottom: 1px solid;
+}
+
+.button_to {
+  width: unset;
+  margin: unset;
+  display: inline-block;
+}
+
+.button_to button {
+  background-color: #002;
+  color: #ffd;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid;
+  border-radius: 0.8rem;
 }
