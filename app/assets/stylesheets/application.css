@@ -24,6 +24,13 @@ h1 {
   margin-block-end: 1.5rem;
 }
 
+a {
+  color: #002;
+  font-size: 1.5rem;
+  margin-inline-end: 1rem;
+}
+
+/* #index view */
 #products > h1 {
   margin-block-start: 1rem;
 }
@@ -38,6 +45,7 @@ h1 {
   margin-block-end: unset;
 }
 
+/* _form partial */
 form {
   width: min(500px, 80%);
   margin: auto;
@@ -91,12 +99,7 @@ div[role="status"] {
   background-color: #0804;
 }
 
-a {
-  color: #002;
-  font-size: 1.5rem;
-  margin-inline-end: 1rem;
-}
-
+/* #show view */
 p {
   font-size: 1.5rem;
 }
