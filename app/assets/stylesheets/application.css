@@ -18,3 +18,66 @@ body {
 .container {
   margin: 16px;
 }
+
+h1 {
+  font-size: 3rem;
+  margin-block-end: 1.5rem;
+}
+
+form {
+  width: min(500px, 80%);
+  margin: auto;
+
+  label, input {
+    font-size: 1.5rem;
+  }
+
+  label {
+    display: block;
+    margin-block-end: 0.2rem;
+  }
+
+  label::after{
+    content: ":"
+  }
+
+  input {
+    width: 100%;
+    padding: 0.3rem 0.5rem;
+    background-color: inherit;
+    border: 1px solid;
+    border-radius: 0.8rem;
+  }
+
+  input[type="submit"] {
+    display: block;
+    width: 70%;
+    margin: 1.5rem auto 0;
+    background-color: #002;
+    color: #ffd;
+  }
+}
+
+div[role="alert"], div[role="notice"] {
+  font-size: 1.5rem;
+  width: fit-content;
+  margin: auto;
+  border: 1px solid;
+  border-radius: 0.8rem;
+  padding: 0.5rem 1rem;
+}
+
+div[role="alert"] {
+  color: #f00;
+  background-color: #f004;
+} 
+
+div[role="notice"] {
+  color: #080;
+  background-color: #0804;
+}
+
+main > a {
+  color: #002;
+  font-size: 1.5rem;
+}
