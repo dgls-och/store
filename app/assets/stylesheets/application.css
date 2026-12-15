@@ -58,7 +58,7 @@ form {
   }
 }
 
-div[role="alert"], div[role="notice"] {
+div[role="alert"], div[role="status"] {
   font-size: 1.5rem;
   width: fit-content;
   margin: auto;
@@ -72,7 +72,7 @@ div[role="alert"] {
   background-color: #f004;
 } 
 
-div[role="notice"] {
+div[role="status"] {
   color: #080;
   background-color: #0804;
 }
